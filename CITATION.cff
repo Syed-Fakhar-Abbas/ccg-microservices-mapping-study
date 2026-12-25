@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the article."
+title: "Replication package: Coupling, Cohesion, and Granularity in Microservice Architectures from Design to Operations: A Systematic Mapping Study"
+type: dataset
+authors:
+  - family-names: Abbas
+    given-names: Syed Fakhar
+    email: 38276@students.riphah.edu.pk
+    affiliation: "Riphah International University, Rawalpindi, Pakistan"
+  - family-names: Ahmed
+    given-names: Musharif
+    affiliation: "Riphah International University, Rawalpindi, Pakistan"
+  - family-names: Khan
+    given-names: Naurin Farooq
+    affiliation: "Riphah International University, Rawalpindi, Pakistan"
+repository-code: "https://github.com/Syed-Fakhar-Abbas/ccg-microservices-mapping-study"
+license: CC-BY-4.0
+keywords:
+  - microservices
+  - coupling
+  - cohesion
+  - granularity
+  - systematic mapping study
+date-released: "2026-12-25"

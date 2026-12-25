@@ -1,0 +1,14 @@
+authors,year,title,doi,criterion,reason
+Fritzsch J; Bogner J; Zimmermann A; Wagner S,2019,From monolith to microservices: A classification of refactoring approaches,10.1007/978-3-030-06019-0_10,E3,secondary study
+Gintoro; Gaol FL; Fajar AN; Girsang AS,2025,Enhancing service coupling in microservice architecture: Strategies and design characteristics,10.1007/978-3-032-01133-6_10,E3,literature-based study
+Mendonca NC; Box C; Manolache C; Ryan L,2021,The monolith strikes back: Why Istio migrated from microservices to a monolithic architecture,10.1109/MS.2021.3080335,E3,magazine report
+Carvalho L; Garcia A; Colanzi TE; Assuncao WKG; Pereira JA; Fonseca B; Ribeiro M; Lucena C,2020,Search-based many-criteria identification of microservices from legacy systems,10.1145/3377929.3389930,E4,two-page abstract of the work included as S51
+Apolinario DRD; de Franca BBN,2020,Towards a method for monitoring the coupling evolution of microservice-based architectures,10.1145/3425269.3425273,E4,earlier version of the work included as S40
+Rademacher F; Sachweh S; Zundorf A,2019,Aspect-oriented modeling of technology heterogeneity in microservice architecture,10.1109/ICSA.2019.00011,I2,"principles not defined, measured, or evaluated"
+De Iasio A; Zimeo E,2021,A framework for microservices synchronization,10.1002/spe.2877,I2,"principles not defined, measured, or evaluated"
+Freire AFAA; Sampaio AF; Carvalho LHL; Medeiros O; Mendonca NC,2021,Migrating production monolithic systems to microservices using aspect oriented programming,10.1002/spe.2956,I2,"principles not defined, measured, or evaluated"
+Soylemez M; Tekinerdogan B; Tarhan AK,2024,Microservice reference architecture design: A multi-case study,10.1002/spe.3241,I2,"principles not defined, measured, or evaluated"
+Maggi K; Verdecchia R; Scommegna L; Vicario E,2024,CLAIM: A lightweight approach to identify microservices in dockerized environments,10.1145/3661167.3661206,I2,"principles not defined, measured, or evaluated"
+Haselbock S; Weinreich R; Buchgeher G,2018,An expert interview study on areas of microservice design,10.1109/SOCA.2018.00028,I2,"principles not defined, measured, or evaluated"
+Maggi K; Verdecchia R; Scommegna L; Vicario E,2025,Evolution of code technical debt in microservices architectures,10.1016/j.jss.2024.112301,I2,"code-level technical debt, not the three principles"
+Cerny T; Donahoo MJ; Pechanec J,2017,"Disambiguation and comparison of SOA, microservices and self-contained systems",10.1145/3129676.3129682,I2,"comparison of architectural styles; principles not defined, measured, or evaluated"

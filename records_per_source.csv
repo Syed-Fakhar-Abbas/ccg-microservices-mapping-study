@@ -1,0 +1,10 @@
+source,records_retrieved,primary_studies_by_publisher
+IEEE Xplore,1533,29
+ACM Digital Library,458,17
+SpringerLink,69,15
+ScienceDirect (Elsevier),1136,7
+Wiley Online Library,62,2
+Snowballing (records not in the database export),24,
+Update (cut-off July 2026),13,
+"Other publishers (SciTePress, River Publishers)",,2
+Total,3295,72

@@ -1,0 +1,14 @@
+id,authors,year,title,doi
+S02,"Gysel, Michael; Kolbener, Lukas; Giersche, Wolfgang; Zimmermann, Olaf",2016,Service Cutter: A systematic approach to service decomposition,10.1007/978-3-319-44482-6_12
+S08,"Baresi, Luciano; Garriga, Martin; De Renzis, Alan",2017,Microservices identification through interface analysis,10.1007/978-3-319-67262-5_2
+S21,"Nunes, Luis; Santos, Nuno; Rito Silva, Antonio",2019,From a monolith to a microservices architecture: An approach based on transactional contexts,10.1007/978-3-030-29983-5_3
+S27,"Al-Debagy, Omar; Martinek, Peter",2020,A metrics framework for evaluating microservices architecture designs,10.13052/jwe1540-9589.19341
+S26,"Taibi, Davide; Systa, Kari",2020,A decomposition and metric-based evaluation framework for microservices,10.1007/978-3-030-49432-2_7
+S39,"Jin, Wuxia; Liu, Ting; Cai, Yuanfang; Kazman, Rick; Mo, Ran; Zheng, Qinghua",2021,Service candidate identification from monolithic systems based on execution traces,10.1109/TSE.2019.2910531
+S40,"Apolinario, Daniel R. F.; de Franca, Breno B. N.",2021,A method for monitoring the coupling evolution of microservice-based architectures,10.1186/s13173-021-00120-y
+S51,"Assuncao, Wesley K. G.; Colanzi, Thelma Elita; Carvalho, Luiz; Garcia, Alessandro; Pereira, Juliana Alves; de Lima, Maria Julia; Lucena, Carlos",2022,Analysis of a many-objective optimization approach for identifying microservices from legacy systems,10.1007/s10664-021-10049-7
+S52,"Peng, Xin; Zhang, Chenxi; Zhao, Zhongyuan; Isami, Akasaka; Guo, Xiaofeng; Cui, Yunna",2022,Trace analysis based microservice architecture measurement,10.1145/3540250.3558951
+S53,"Bajaj, Deepali; Goel, Anita; Gupta, S. C.",2022,GreenMicro: Identifying microservices from use cases in greenfield development,10.1109/ACCESS.2022.3182495
+S67,"Rojas-Perez, Juan C.; Fragoso-Diaz, Olivia G.; Sanchez-Gonzalez, Guadalupe A.",2025,Cohesion metrics for microservices,10.1109/ACCESS.2025.3589789
+S68,"Li, Xiaozhou; Ahmad, Noman; Cerny, Tomas; Janes, Andrea; Lenarduzzi, Valentina; Taibi, Davide",2025,Toward organizational decoupling in microservices through key developer allocation,10.1109/ICSA-C65153.2025.00009
+S69,"Abbas, Syed Fakhar; Ahmed, Musharif; Bakhshi, Asim; Manzoor, Sadaf",2026,Toward intelligent runtime adaptation in microservices: Empirical trade-off analysis and a hybrid AI framework,10.1007/s10515-026-00627-8

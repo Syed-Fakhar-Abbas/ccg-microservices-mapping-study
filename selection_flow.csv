@@ -1,0 +1,5 @@
+stage,assessed,excluded,retained,cohens_kappa,note
+1 title screening,3295,2961,334,0.81,
+2 abstract screening,334,208,126,0.87,
+3 full-text retrieval,126,37,89,,full text not obtained or preliminary version of a later paper
+4 full-text assessment,89,17,72,0.84,"9 by I2, 5 by E3, 3 by E4"
